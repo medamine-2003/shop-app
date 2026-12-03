@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop App — Staff Login</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <span class="brand">Shop App — Staff Portal</span>
+      <nav>
+        <a href="/index.html">Back to Storefront</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card narrow">
+      <h1>Staff Login</h1>
+      <p class="muted">For support and admin accounts only.</p>
+      <div id="status-msg" class="alert hidden"></div>
+      <form id="staff-login-form">
+        <div class="form-group">
+          <label for="email">Staff Email</label>
+          <input id="email" type="email" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">Sign In</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/staff-login.js"></script>
+</body>
+</html>

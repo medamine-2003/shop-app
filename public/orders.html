@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop App — Orders</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="/index.html">Shop App</a>
+      <nav id="main-nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Order History</h1>
+    <div id="status-msg" class="alert hidden"></div>
+
+    <div class="card">
+      <h2>Look Up Order by ID</h2>
+      <form id="lookup-form" class="row">
+        <input id="order-id-input" type="number" min="1" placeholder="Enter Order ID (e.g. 1)" style="max-width: 240px;" required />
+        <button type="submit" class="btn">View Order</button>
+      </form>
+      <div id="order-detail" class="hidden" style="margin-top: 1rem;"></div>
+    </div>
+
+    <div class="card">
+      <h2>Your Orders</h2>
+      <div id="orders-list"></div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>

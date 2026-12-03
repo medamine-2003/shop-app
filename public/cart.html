@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop App — Cart &amp; Checkout</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="/index.html">Shop App</a>
+      <nav id="main-nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Your Cart</h1>
+    <div id="status-msg" class="alert hidden"></div>
+
+    <div id="cart-container" class="card"></div>
+
+    <div id="checkout-card" class="card hidden">
+      <h2>Simulated Checkout</h2>
+      <p class="muted">No real card is charged — submitting creates a paid order in the database.</p>
+      <form id="checkout-form">
+        <div class="form-group">
+          <label for="order-notes">Order Notes (optional)</label>
+          <textarea id="order-notes" placeholder="Delivery instructions, gift notes, etc."></textarea>
+        </div>
+        <button type="submit" class="btn">Pay &amp; Place Order</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>
